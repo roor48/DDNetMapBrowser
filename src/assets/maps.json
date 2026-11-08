@@ -1,5 +1,31 @@
 [
     {
+        "name": "Sono",
+        "website": "https://ddnet.org/maps/Sono",
+        "thumbnail": "https://ddnet.org/ranks/maps/Sono.png",
+        "web_preview": "https://ddnet.org/mappreview/?map=Sono",
+        "type": "Novice",
+        "points": 5,
+        "difficulty": 5,
+        "mapper": "Nixus & Ililja_",
+        "release": "2026-11-07 18:00",
+        "width": 700,
+        "height": 350,
+        "tiles": [
+            "DFREEZE",
+            "EHOOK_START",
+            "SOLO_START",
+            "SUPER_START",
+            "WEAPON_GRENADE",
+            "STOP",
+            "THROUGH_ALL",
+            "TUNE",
+            "TELEINEVIL",
+            "TELECHECK",
+            "CHECKPOINT_FIRST"
+        ]
+    },
+    {
         "name": "Kidou",
         "website": "https://ddnet.org/maps/Kidou",
         "thumbnail": "https://ddnet.org/ranks/maps/Kidou.png",
