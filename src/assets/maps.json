@@ -1,5 +1,47 @@
 [
     {
+        "name": "VeryLongCat",
+        "website": "https://ddnet.org/maps/VeryLongCat",
+        "thumbnail": "https://ddnet.org/ranks/maps/VeryLongCat.png",
+        "web_preview": "https://ddnet.org/mappreview/?map=VeryLongCat",
+        "type": "Oldschool",
+        "points": 6,
+        "difficulty": 1,
+        "mapper": "Dacent & Pushistik",
+        "release": "2026-11-14 18:00",
+        "width": 200,
+        "height": 200,
+        "tiles": [
+            "EHOOK_START",
+            "WEAPON_RIFLE",
+            "STOP",
+            "TELEIN",
+            "CHECKPOINT_FIRST"
+        ]
+    },
+    {
+        "name": "LongCat 2",
+        "website": "https://ddnet.org/maps/LongCat-32-2",
+        "thumbnail": "https://ddnet.org/ranks/maps/LongCat_2.png",
+        "web_preview": "https://ddnet.org/mappreview/?map=LongCat+2",
+        "type": "Oldschool",
+        "points": 6,
+        "difficulty": 1,
+        "mapper": "Dacent",
+        "release": "2026-11-14 15:00",
+        "width": 200,
+        "height": 200,
+        "tiles": [
+            "WEAPON_SHOTGUN",
+            "WEAPON_GRENADE",
+            "WEAPON_RIFLE",
+            "STOP",
+            "TELEIN",
+            "TELECHECK",
+            "CHECKPOINT_FIRST"
+        ]
+    },
+    {
         "name": "Sono",
         "website": "https://ddnet.org/maps/Sono",
         "thumbnail": "https://ddnet.org/ranks/maps/Sono.png",
