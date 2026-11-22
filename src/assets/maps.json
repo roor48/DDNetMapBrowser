@@ -1,5 +1,25 @@
 [
     {
+        "name": "Reef",
+        "website": "https://ddnet.org/maps/Reef",
+        "thumbnail": "https://ddnet.org/ranks/maps/Reef.png",
+        "web_preview": "https://ddnet.org/mappreview/?map=Reef",
+        "type": "Brutal",
+        "points": 27,
+        "difficulty": 4,
+        "mapper": "PRO_Gaming1921 & wee",
+        "release": "2026-11-21 15:00",
+        "width": 1053,
+        "height": 280,
+        "tiles": [
+            "STOP",
+            "THROUGH_ALL",
+            "TELEINEVIL",
+            "TELECHECK",
+            "CHECKPOINT_FIRST"
+        ]
+    },
+    {
         "name": "VeryLongCat",
         "website": "https://ddnet.org/maps/VeryLongCat",
         "thumbnail": "https://ddnet.org/ranks/maps/VeryLongCat.png",
