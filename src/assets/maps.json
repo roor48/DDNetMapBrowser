@@ -1,5 +1,24 @@
 [
     {
+        "name": "Inferno",
+        "website": "https://ddnet.org/maps/Inferno",
+        "thumbnail": "https://ddnet.org/ranks/maps/Inferno.png",
+        "web_preview": "https://ddnet.org/mappreview/?map=Inferno",
+        "type": "Brutal",
+        "points": 27,
+        "difficulty": 4,
+        "mapper": "Ililja_",
+        "release": "2026-11-28 18:00",
+        "width": 926,
+        "height": 920,
+        "tiles": [
+            "DEATH",
+            "SOLO_START",
+            "THROUGH_ALL",
+            "CHECKPOINT_FIRST"
+        ]
+    },
+    {
         "name": "Reef",
         "website": "https://ddnet.org/maps/Reef",
         "thumbnail": "https://ddnet.org/ranks/maps/Reef.png",
