@@ -1,5 +1,35 @@
 [
     {
+        "name": "Revenge",
+        "website": "https://ddnet.org/maps/Revenge",
+        "thumbnail": "https://ddnet.org/ranks/maps/Revenge.png",
+        "web_preview": "https://ddnet.org/mappreview/?map=Revenge",
+        "type": "Solo",
+        "points": 16,
+        "difficulty": 4,
+        "mapper": "VebRantium",
+        "release": "2026-12-05 15:00",
+        "width": 247,
+        "height": 165,
+        "tiles": [
+            "DEATH",
+            "DFREEZE",
+            "TELE_GUN",
+            "JETPACK_START",
+            "WEAPON_SHOTGUN",
+            "WEAPON_GRENADE",
+            "POWERUP_NINJA",
+            "WEAPON_RIFLE",
+            "DRAGGER",
+            "SWITCH_TIMED",
+            "STOP",
+            "THROUGH_ALL",
+            "TELECHECK",
+            "TELEINWEAPON",
+            "CHECKPOINT_FIRST"
+        ]
+    },
+    {
         "name": "Inferno",
         "website": "https://ddnet.org/maps/Inferno",
         "thumbnail": "https://ddnet.org/ranks/maps/Inferno.png",
