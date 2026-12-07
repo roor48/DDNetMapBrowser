@@ -1,5 +1,34 @@
 [
     {
+        "name": "Celeste",
+        "website": "https://ddnet.org/maps/Celeste",
+        "thumbnail": "https://ddnet.org/ranks/maps/Celeste.png",
+        "web_preview": "https://ddnet.org/mappreview/?map=Celeste",
+        "type": "Solo",
+        "points": 12,
+        "difficulty": 3,
+        "mapper": "Quix & texnonik",
+        "release": "2026-12-06 15:44",
+        "width": 5218,
+        "height": 973,
+        "tiles": [
+            "JUMP",
+            "TELE_LASER",
+            "WALLJUMP",
+            "WEAPON_RIFLE",
+            "CRAZY_SHOTGUN",
+            "DOOR",
+            "SWITCH_TIMED",
+            "SWITCH",
+            "STOP",
+            "TUNE",
+            "TELEINEVIL",
+            "TELEIN",
+            "TELECHECK",
+            "CHECKPOINT_FIRST"
+        ]
+    },
+    {
         "name": "Revenge",
         "website": "https://ddnet.org/maps/Revenge",
         "thumbnail": "https://ddnet.org/ranks/maps/Revenge.png",
