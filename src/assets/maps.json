@@ -1,5 +1,26 @@
 [
     {
+        "name": "Cosmic",
+        "website": "https://ddnet.org/maps/Cosmic",
+        "thumbnail": "https://ddnet.org/ranks/maps/Cosmic.png",
+        "web_preview": "https://ddnet.org/mappreview/?map=Cosmic",
+        "type": "Brutal",
+        "points": 24,
+        "difficulty": 3,
+        "mapper": "PRO_Gaming1921 & ɳ0vą",
+        "release": "2026-12-13 15:00",
+        "width": 955,
+        "height": 139,
+        "tiles": [
+            "STOP",
+            "THROUGH_ALL",
+            "TUNE",
+            "TELEINEVIL",
+            "TELECHECK",
+            "CHECKPOINT_FIRST"
+        ]
+    },
+    {
         "name": "Celeste",
         "website": "https://ddnet.org/maps/Celeste",
         "thumbnail": "https://ddnet.org/ranks/maps/Celeste.png",
