@@ -1,5 +1,26 @@
 [
     {
+        "name": "deep space",
+        "website": "https://ddnet.org/maps/deep-32-space",
+        "thumbnail": "https://ddnet.org/ranks/maps/deep_space.png",
+        "web_preview": "https://ddnet.org/mappreview/?map=deep+space",
+        "type": "Solo",
+        "points": 4,
+        "difficulty": 1,
+        "mapper": "文哥牛逼 & Zag bagis",
+        "release": "2026-12-16 18:00",
+        "width": 480,
+        "height": 426,
+        "tiles": [
+            "JETPACK_START",
+            "DOOR",
+            "SWITCH",
+            "STOP",
+            "TELECHECK",
+            "CHECKPOINT_FIRST"
+        ]
+    },
+    {
         "name": "Cosmic",
         "website": "https://ddnet.org/maps/Cosmic",
         "thumbnail": "https://ddnet.org/ranks/maps/Cosmic.png",
