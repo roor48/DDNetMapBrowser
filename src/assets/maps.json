@@ -1,5 +1,26 @@
 [
     {
+        "name": "Simple Down 4",
+        "website": "https://ddnet.org/maps/Simple-32-Down-32-4",
+        "thumbnail": "https://ddnet.org/ranks/maps/Simple_Down_4.png",
+        "web_preview": "https://ddnet.org/mappreview/?map=Simple+Down+4",
+        "type": "Brutal",
+        "points": 27,
+        "difficulty": 4,
+        "mapper": "Zweitleben",
+        "release": "2026-12-19 15:00",
+        "width": 1000,
+        "height": 1100,
+        "tiles": [
+            "DEATH",
+            "DFREEZE",
+            "SOLO_START",
+            "STOP",
+            "THROUGH_ALL",
+            "CHECKPOINT_FIRST"
+        ]
+    },
+    {
         "name": "deep space",
         "website": "https://ddnet.org/maps/deep-32-space",
         "thumbnail": "https://ddnet.org/ranks/maps/deep_space.png",
