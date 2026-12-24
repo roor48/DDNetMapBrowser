@@ -1,5 +1,29 @@
 [
     {
+        "name": "Abyssicle",
+        "website": "https://ddnet.org/maps/Abyssicle",
+        "thumbnail": "https://ddnet.org/ranks/maps/Abyssicle.png",
+        "web_preview": "https://ddnet.org/mappreview/?map=Abyssicle",
+        "type": "Event",
+        "points": 20,
+        "difficulty": 5,
+        "mapper": "PRO_Gaming1921",
+        "release": "2026-12-23 18:51",
+        "width": 1601,
+        "height": 3265,
+        "tiles": [
+            "DFREEZE",
+            "SOLO_START",
+            "WEAPON_SHOTGUN",
+            "WEAPON_GRENADE",
+            "WEAPON_RIFLE",
+            "STOP",
+            "THROUGH_ALL",
+            "TELECHECK",
+            "CHECKPOINT_FIRST"
+        ]
+    },
+    {
         "name": "Simple Down 4",
         "website": "https://ddnet.org/maps/Simple-32-Down-32-4",
         "thumbnail": "https://ddnet.org/ranks/maps/Simple_Down_4.png",
