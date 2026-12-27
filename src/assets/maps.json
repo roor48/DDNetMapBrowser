@@ -1,5 +1,28 @@
 [
     {
+        "name": "Mulberry",
+        "website": "https://ddnet.org/maps/Mulberry",
+        "thumbnail": "https://ddnet.org/ranks/maps/Mulberry.png",
+        "web_preview": "https://ddnet.org/mappreview/?map=Mulberry",
+        "type": "Dummy",
+        "points": 15,
+        "difficulty": 2,
+        "mapper": "paproninja",
+        "release": "2026-12-26 15:00",
+        "width": 690,
+        "height": 157,
+        "tiles": [
+            "DEATH",
+            "DFREEZE",
+            "EHOOK_START",
+            "DOOR",
+            "SWITCH",
+            "STOP",
+            "THROUGH_ALL",
+            "CHECKPOINT_FIRST"
+        ]
+    },
+    {
         "name": "Abyssicle",
         "website": "https://ddnet.org/maps/Abyssicle",
         "thumbnail": "https://ddnet.org/ranks/maps/Abyssicle.png",
