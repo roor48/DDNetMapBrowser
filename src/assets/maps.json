@@ -1,5 +1,26 @@
 [
     {
+        "name": "Misty",
+        "website": "https://ddnet.org/maps/Misty",
+        "thumbnail": "https://ddnet.org/ranks/maps/Misty.png",
+        "web_preview": "https://ddnet.org/mappreview/?map=Misty",
+        "type": "Moderate",
+        "points": 7,
+        "difficulty": 1,
+        "mapper": "bkz0620 & xsxz",
+        "release": "2026-12-28 17:00",
+        "width": 1648,
+        "height": 146,
+        "tiles": [
+            "DFREEZE",
+            "STOP",
+            "THROUGH_ALL",
+            "TELEINEVIL",
+            "TELECHECK",
+            "CHECKPOINT_FIRST"
+        ]
+    },
+    {
         "name": "Mulberry",
         "website": "https://ddnet.org/maps/Mulberry",
         "thumbnail": "https://ddnet.org/ranks/maps/Mulberry.png",
