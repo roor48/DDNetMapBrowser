@@ -1,5 +1,34 @@
 [
     {
+        "name": "Silly Scramble",
+        "website": "https://ddnet.org/maps/Silly-32-Scramble",
+        "thumbnail": "https://ddnet.org/ranks/maps/Silly_Scramble.png",
+        "web_preview": "https://ddnet.org/mappreview/?map=Silly+Scramble",
+        "type": "Dummy",
+        "points": 20,
+        "difficulty": 3,
+        "mapper": "Ciniminix",
+        "release": "2026-12-30 17:00",
+        "width": 621,
+        "height": 529,
+        "tiles": [
+            "DEATH",
+            "DFREEZE",
+            "WEAPON_RIFLE",
+            "CRAZY_SHOTGUN",
+            "DRAGGER",
+            "DOOR",
+            "SWITCH_TIMED",
+            "SWITCH",
+            "STOP",
+            "THROUGH_ALL",
+            "TUNE",
+            "TELEINEVIL",
+            "TELECHECK",
+            "CHECKPOINT_FIRST"
+        ]
+    },
+    {
         "name": "Misty",
         "website": "https://ddnet.org/maps/Misty",
         "thumbnail": "https://ddnet.org/ranks/maps/Misty.png",
